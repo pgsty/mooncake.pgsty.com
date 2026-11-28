@@ -14,6 +14,7 @@ upstream_copyright: "© 2025 Pranav Aurora (Mooncake Labs Inc.)"
 aliases:
   - "/blog/pgmooncake-v02discussion/"
   - "/blog/post/pgmooncake-v02discussion/"
+  - /blog/release/pgmooncake-v02discussion/
 images: ["/blog/covers/pgmooncake-v02discussion.svg"]
 ---
 
@@ -55,7 +56,7 @@ This is a major unlock, making columnstore tables viable for high-concurrency OL
 
 ## So, where does that put us?
 
-`pg_mooncake` is the easiest way to get fast analytics inside Postgres. With v0.2 (and PGSTY's [`v0.3.0` release](/blog/release/pg-mooncake-0.3.0/)), key use cases improve even further:
+`pg_mooncake` is the easiest way to get fast analytics inside Postgres. With v0.2 (and PGSTY's [`v0.3.0` release](/release/pg-mooncake-0.3.0/)), key use cases improve even further:
 
 1. **User-facing analytics with Postgres** – Full ORM support, joins with regular Postgres tables, and only 1 system to manage.
 2. **Logs, chat history, time series** – Optimized for high-rate ingest with the benefits of Parquet compression and low storage costs.

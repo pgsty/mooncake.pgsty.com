@@ -43,7 +43,7 @@ hero:
       style: ghost
   detail:
     label: 了解 pg_mooncake 0.3.0 新特性
-    url: /blog/release/pg-mooncake-0.3.0/
+    url: /release/pg-mooncake-0.3.0/
 
 metrics:
   eyebrow: 实时 HTAP 与湖仓一体性能
@@ -242,7 +242,7 @@ faq:
         与 [`pgsty/moonlink`](https://github.com/pgsty/moonlink)——以保障 PostgreSQL 开源生态用户的持续可用性。
     - question: PGSTY 发布的 pg_mooncake 0.3.0 版本有哪些核心改进？
       answer: >-
-        [**`pg_mooncake 0.3.0`**](/zh/blog/release/pg-mooncake-0.3.0/) 将 PostgreSQL 扩展升级至 **`pgrx 0.19.3`**（全面支持 **PostgreSQL 14–18**），
+        [**`pg_mooncake 0.3.0`**](/zh/release/pg-mooncake-0.3.0/) 将 PostgreSQL 扩展升级至 **`pgrx 0.19.3`**（全面支持 **PostgreSQL 14–18**），
         将 **`duckdb_mooncake`（`v0.0.2`）** 适配至 **`pg_duckdb 1.2.0`** 与 **DuckDB `v2.0.0`**（改用导出的多文件 Parquet 统计信息接口并消除对象缓存互斥锁重入死锁），
         修复了 **`moonlink`（`v0.0.1`）** 在其他表推进数据库 WAL 时导致 `create_snapshot(lsn)` 挂起超时的问题，自动为现有分区叶子表设置 `REPLICA IDENTITY FULL`，
         并修复了 20 余项 RustSec 依赖安全公告。
@@ -280,6 +280,6 @@ cta:
       icon: fa-solid fa-code
       style: ghost
     - label: v0.3.0 发布说明
-      url: /blog/release/pg-mooncake-0.3.0/
+      url: /release/pg-mooncake-0.3.0/
       icon: fa-solid fa-tag
       style: ghost

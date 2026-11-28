@@ -43,7 +43,7 @@ hero:
       style: ghost
   detail:
     label: What's new in pg_mooncake 0.3.0
-    url: /blog/release/pg-mooncake-0.3.0/
+    url: /release/pg-mooncake-0.3.0/
 
 metrics:
   eyebrow: Real-Time HTAP & Lakehouse Performance
@@ -243,7 +243,7 @@ faq:
         [`pgsty/duckdb_mooncake`](https://github.com/pgsty/duckdb_mooncake), and [`pgsty/moonlink`](https://github.com/pgsty/moonlink)—for the PostgreSQL ecosystem.
     - question: What changed in PGSTY's pg_mooncake 0.3.0 release?
       answer: >-
-        [**`pg_mooncake 0.3.0`**](/blog/release/pg-mooncake-0.3.0/) upgrades the Rust PostgreSQL extension to **`pgrx 0.19.3`**
+        [**`pg_mooncake 0.3.0`**](/release/pg-mooncake-0.3.0/) upgrades the Rust PostgreSQL extension to **`pgrx 0.19.3`**
         (supporting **PostgreSQL 14–18**), ports **`duckdb_mooncake` (`v0.0.2`)** to **`pg_duckdb 1.2.0`** and **DuckDB `v2.0.0`**
         (using exported multi-file Parquet statistics interfaces without object-cache lock reentrancy), fixes **`moonlink` (`v0.0.1`)**
         `create_snapshot(lsn)` hangs when unrelated tables advance database WAL, automatically sets `REPLICA IDENTITY FULL` on existing
@@ -286,6 +286,6 @@ cta:
       icon: fa-solid fa-code
       style: ghost
     - label: Release Notes
-      url: /blog/release/pg-mooncake-0.3.0/
+      url: /release/pg-mooncake-0.3.0/
       icon: fa-solid fa-tag
       style: ghost

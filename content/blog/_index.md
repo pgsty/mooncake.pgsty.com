@@ -8,6 +8,7 @@ type: blog
 sidebar_root_menu: false
 upstream_source: blog
 upstream_link: https://web.archive.org/web/20250922211258/https://www.mooncake.dev/blog
+blog_index_toggle: true
 cascade:
   type: blog
   upstream_source: blog

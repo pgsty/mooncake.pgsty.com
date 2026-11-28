@@ -15,6 +15,7 @@ tags:
   - "iceberg"
 upstream_source: ""
 upstream_link: ""
+aliases: [/blog/release/pg-mooncake-0.3.0/]
 ---
 
 **`pg_mooncake 0.3.0`** — released alongside **`duckdb_mooncake v0.0.2`** and **`moonlink v0.0.1`** — is the first release of the Mooncake real-time analytics suite maintained by [**PGSTY**](https://github.com/pgsty):

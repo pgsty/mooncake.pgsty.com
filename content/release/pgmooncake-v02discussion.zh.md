@@ -14,6 +14,7 @@ upstream_copyright: "© 2025 Pranav Aurora (Mooncake Labs Inc.)"
 aliases:
   - "/zh/blog/pgmooncake-v02discussion/"
   - "/zh/blog/post/pgmooncake-v02discussion/"
+  - /blog/release/pgmooncake-v02discussion/
 images: ["/blog/covers/pgmooncake-v02discussion.svg"]
 ---
 
@@ -51,7 +52,7 @@ images: ["/blog/covers/pgmooncake-v02discussion.svg"]
 
 ## 这为我们带来了什么？ {#so-where-does-that-put-us}
 
-`pg_mooncake` 是获取 Postgres 原生极速分析最简单的方式。随着 v0.2（以及 PGSTY 维护的 [`v0.3.0` 版本](/zh/blog/release/pg-mooncake-0.3.0/)）的落地，三大核心场景得到了全面增强：
+`pg_mooncake` 是获取 Postgres 原生极速分析最简单的方式。随着 v0.2（以及 PGSTY 维护的 [`v0.3.0` 版本](/zh/release/pg-mooncake-0.3.0/)）的落地，三大核心场景得到了全面增强：
 
 1. **面向用户的实时分析（User-Facing Analytics）** —— 完整的 ORM 支持、与普通 Postgres 表直接 JOIN、只需运维一套数据库；
 2. **日志、对话历史与时序数据** —— 针对高频追加写入深度优化，兼具 Parquet 高压缩率与低存储成本；

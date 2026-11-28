@@ -164,40 +164,24 @@ languages:
           params:
             icon: fa-solid fa-circle-info
             description: PGSTY stewardship, MIT & BSL-1.1 exception licensing, attribution, and SBOM
-        - identifier: blog
-          name: Blog
-          pageRef: /blog
-          weight: 20
-          params:
-            icon: fa-solid fa-blog
-        - identifier: blog-post
-          parent: blog
-          name: Engineering & Deep Dives
-          pageRef: /blog/post
-          weight: 10
-          params:
-            icon: fa-solid fa-compass-drafting
-            description: DuckDB 2.0 adaptation, Moonlink LSN barriers, and Rust dependency audits
-        - identifier: blog-release
-          parent: blog
-          name: Release Notes
-          pageRef: /blog/release
-          weight: 20
-          params:
-            icon: fa-solid fa-tag
-            description: Version announcements for pg_mooncake, duckdb_mooncake, and moonlink
         - identifier: download
           name: Download
           pageRef: /download
-          weight: 30
+          weight: 20
           params:
             icon: fa-solid fa-download
-        - identifier: pigsty
-          name: Pigsty
-          weight: 60
-          url: https://pigsty.io
+        - identifier: blog
+          name: Blog
+          pageRef: /blog
+          weight: 30
           params:
-            icon: fa-solid fa-database
+            icon: fa-solid fa-blog
+        - identifier: release
+          name: Release
+          pageRef: /release
+          weight: 40
+          params:
+            icon: fa-solid fa-tags
         - identifier: github
           name: GitHub
           weight: 70
@@ -336,40 +320,24 @@ languages:
           params:
             icon: fa-solid fa-circle-info
             description: PGSTY 社区维护说明、MIT 与 BSL-1.1 链接豁免许可证、来源署名与 SBOM
-        - identifier: blog
-          name: 博客
-          pageRef: /blog
-          weight: 20
-          params:
-            icon: fa-solid fa-blog
-        - identifier: blog-post
-          parent: blog
-          name: 工程与深度解析
-          pageRef: /blog/post
-          weight: 10
-          params:
-            icon: fa-solid fa-compass-drafting
-            description: DuckDB 2.0 适配、Moonlink LSN 快照屏障与 Rust 依赖安全审计剖析
-        - identifier: blog-release
-          parent: blog
-          name: 发布说明
-          pageRef: /blog/release
-          weight: 20
-          params:
-            icon: fa-solid fa-tag
-            description: pg_mooncake、duckdb_mooncake 与 moonlink 各版本发布公告
         - identifier: download
           name: 下载
           pageRef: /download
-          weight: 30
+          weight: 20
           params:
             icon: fa-solid fa-download
-        - identifier: pigsty
-          name: Pigsty
-          weight: 60
-          url: https://pigsty.cc
+        - identifier: blog
+          name: 博客
+          pageRef: /blog
+          weight: 30
           params:
-            icon: fa-solid fa-database
+            icon: fa-solid fa-blog
+        - identifier: release
+          name: 发布
+          pageRef: /release
+          weight: 40
+          params:
+            icon: fa-solid fa-tags
         - identifier: github
           name: GitHub
           weight: 70

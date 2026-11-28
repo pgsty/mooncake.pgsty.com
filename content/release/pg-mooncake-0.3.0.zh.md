@@ -15,6 +15,7 @@ tags:
   - "iceberg"
 upstream_source: ""
 upstream_link: ""
+aliases: [/blog/release/pg-mooncake-0.3.0/]
 ---
 
 **`pg_mooncake 0.3.0`**（随同 **`duckdb_mooncake v0.0.2`** 与 **`moonlink v0.0.1`** 同步发布）是由 [**PGSTY**](https://github.com/pgsty) 维护的 Mooncake 实时分析套件的首个正式版本：

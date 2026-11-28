@@ -22,7 +22,7 @@ columns:
   - title: "Project & Blog"
     links:
       - { label: "Engineering Blog", url: "blog/post/" }
-      - { label: "Release Notes", url: "blog/release/" }
+      - { label: "Release Notes", url: "release/" }
       - { label: "About & License", url: "docs/about/" }
       - { label: "Attribution", url: "docs/about/attribution/" }
       - { label: "GitHub", url: "https://github.com/pgsty/pg_mooncake", external: true }

@@ -66,7 +66,7 @@ images: ["/blog/covers/mooncake-and-databricks.svg"]
 
 感谢所有一路支持和相信我们的人——用户、早期设计合作伙伴、投资人以及开源社区贡献者。
 
-`pg_mooncake` 将继续保持开源与社区活力（注：现由 [PGSTY 社区](/zh/docs/about/) 持续维护并发布 [`v0.3.0`](/zh/blog/release/pg-mooncake-0.3.0/)）。
+`pg_mooncake` 将继续保持开源与社区活力（注：现由 [PGSTY 社区](/zh/docs/about/) 持续维护并发布 [`v0.3.0`](/zh/release/pg-mooncake-0.3.0/)）。
 
 加入 Databricks 后，Mooncake 同时连接起了两大核心数据疆域：Postgres（Lakebase）与 Lakehouse。终于，天平的两端真正融为了一体。
 

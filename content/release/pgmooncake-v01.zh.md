@@ -13,6 +13,7 @@ upstream_copyright: "© 2025 Mooncake Labs Inc."
 aliases:
   - "/zh/blog/pgmooncake-v01/"
   - "/zh/blog/post/pgmooncake-v01/"
+  - /blog/release/pgmooncake-v01/
 images: ["/blog/covers/pgmooncake-v01.svg"]
 ---
 

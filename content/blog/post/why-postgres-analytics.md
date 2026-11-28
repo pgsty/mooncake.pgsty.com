@@ -56,7 +56,7 @@ This is what we solved with `pg_mooncake` v0.1 by introducing [columnstore table
 
 This approach is similar to that of [Crunchy Data Warehouse](https://www.crunchydata.com/products/warehouse). Both use open data formats (Iceberg, Delta Lake, Parquet) for columnar storage, enabling elite performance ([Top 10 in ClickBench](/blog/post/clickbench-v0.1/)) without any vendor lock-in on data.
 
-We were very happy with the [initial version](/blog/release/pgmooncake-v01/) of `pg_mooncake`. But it's not enough.
+We were very happy with the [initial version](/release/pgmooncake-v01/) of `pg_mooncake`. But it's not enough.
 
 ## Level 3: I need the columnstore to be up-to-date with my Postgres heap table
 

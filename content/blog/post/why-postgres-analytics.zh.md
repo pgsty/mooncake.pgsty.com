@@ -54,7 +54,7 @@ images: ["/blog/covers/why-postgres-analytics.jpg"]
 
 这一思路与 [Crunchy Data Warehouse](https://www.crunchydata.com/products/warehouse) 类似：两者都采用开放数据格式（Iceberg、Delta Lake、Parquet）作为底层列式存储，在避免任何数据供应商锁定的同时提供顶尖性能（[ClickBench 全球前十](/zh/blog/post/clickbench-v0.1/)）。
 
-我们对 `pg_mooncake` 的[首个正式版本（v0.1）](/zh/blog/release/pgmooncake-v01/)非常满意。但很快我们发现，这还远远不够。
+我们对 `pg_mooncake` 的[首个正式版本（v0.1）](/zh/release/pgmooncake-v01/)非常满意。但很快我们发现，这还远远不够。
 
 ## Level 3：我需要列存表与我的 Postgres 业务堆表保持实时同步 {#level-3-i-need-the-columnstore-to-be-up-to-date-with-my-postgres-heap-table}
 
