@@ -8,7 +8,7 @@ upstream_link: ""
 cascade:
   upstream_link: ""
 aliases:
-  - /zh/about/
+  - /about/
 ---
 
 **`mooncake.pgsty.com`** 是 [**PGSTY**](https://github.com/pgsty) 维护的 **Mooncake**（面向 PostgreSQL 与 DuckDB 的实时分析生态）分支项目的伴生文档与工程站点：

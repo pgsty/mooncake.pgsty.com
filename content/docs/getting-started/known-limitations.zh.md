@@ -6,8 +6,8 @@ weight: 20
 icon: fa-solid fa-triangle-exclamation
 upstream_link: https://web.archive.org/web/20251207100516/https://docs.mooncake.dev/pg/get-started/known-limitations
 aliases:
-  - "/zh/pg/get-started/known-limitations/"
-  - "/zh/get-started/known-limitations/"
+  - "/pg/get-started/known-limitations/"
+  - "/get-started/known-limitations/"
 ---
 
 在生产环境部署使用 `pg_mooncake`（`v0.3.0`）之前，请仔细阅读以下架构约束与当前已知限制。

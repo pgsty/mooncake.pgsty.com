@@ -7,9 +7,9 @@ icon: fa-solid fa-arrows-rotate
 upstream_source: moonlink
 upstream_link: https://github.com/Mooncake-Labs/moonlink
 aliases:
-  - "/zh/moonlink/intro/"
-  - "/zh/intro/moonlink/"
-  - "/zh/moonlink/"
+  - "/moonlink/intro/"
+  - "/intro/moonlink/"
+  - "/moonlink/"
 ---
 
 **Moonlink**（[`pgsty/moonlink`](https://github.com/pgsty/moonlink)，当前正式版本 **`v0.0.1`**）是一个使用 Rust 编写的高性能实时列存摄取库与独立服务，旨在无需引入 Apache Spark 或 Kafka 的前提下，面向在线业务系统与事件流实时构建并维护 **Apache Iceberg v2** 与 **Delta Lake** 表。

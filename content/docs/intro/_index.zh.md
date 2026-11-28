@@ -6,9 +6,9 @@ weight: 10
 icon: fa-solid fa-compass
 upstream_link: https://web.archive.org/web/20251207085834/https://docs.mooncake.dev/pg/intro/
 aliases:
-  - "/zh/pg/intro/"
-  - "/zh/intro/"
-  - "/zh/pg/"
+  - "/pg/intro/"
+  - "/intro/"
+  - "/pg/"
 ---
 
 **`pg_mooncake`** 是一款 PostgreSQL 扩展，能够在数据库内部直接提供**实时列存镜像表**（`USING mooncake`）、基于 **DuckDB 2.0** 的向量化分析执行引擎（通过 [`pg_duckdb`](https://pgext.cloud/e/pg_duckdb) 与 [`duckdb_mooncake`](/zh/docs/intro/duckdb-mooncake/)），以及开放的 **Apache Iceberg v2** 湖仓存储（由 [`moonlink`](/zh/docs/intro/moonlink/) 驱动）。

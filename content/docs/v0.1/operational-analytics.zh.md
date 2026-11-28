@@ -6,10 +6,10 @@ weight: 85
 icon: fa-solid fa-bolt
 upstream_link: https://web.archive.org/web/20251207100042/https://docs.mooncake.dev/pg/0.1/Use-cases/OperationalAnalytics
 aliases:
-  - "/zh/pg/0.1/Use-cases/OperationalAnalytics/"
-  - "/zh/0.1/Use-cases/OperationalAnalytics/"
-  - "/zh/pg/0.1/use-cases/operationalanalytics/"
-  - "/zh/0.1/use-cases/operationalanalytics/"
+  - "/pg/0.1/Use-cases/OperationalAnalytics/"
+  - "/0.1/Use-cases/OperationalAnalytics/"
+  - "/pg/0.1/use-cases/operationalanalytics/"
+  - "/0.1/use-cases/operationalanalytics/"
 ---
 
 > [!WARNING] `pg_mooncake v0.1` 历史归档文档（Delta Lake 引擎）

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="pg_mooncake 0.3.4: Flexible pg_duckdb 1.2.1+ Compatibility and Direct 0.3.x Upgrades">
+  <defs>
+    <linearGradient id="bg034" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1A120B"/>
+      <stop offset="55%" stop-color="#312012"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg034)"/>
+  <circle cx="1020" cy="180" r="240" fill="#F59E0B" fill-opacity="0.11"/>
+  <circle cx="980" cy="460" r="180" fill="#A3E635" fill-opacity="0.09"/>
+  <rect x="72" y="72" width="1056" height="486" rx="28" fill="rgba(19,28,39,0.74)" stroke="rgba(251,191,36,0.40)" stroke-width="2"/>
+  <text x="124" y="156" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20" font-weight="700" fill="#FBBF24" letter-spacing="3">PGSTY RELEASE ANNOUNCEMENT · 2026-11-24</text>
+  <text x="124" y="252" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="68" font-weight="800" fill="#F8FAFC">pg_mooncake 0.3.4</text>
+  <text x="124" y="324" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="33" font-weight="600" fill="#CBD5E1">pg_duckdb 1.2.1+ Compatibility, PGXS Pinning &amp; Direct Upgrades</text>
+  <rect x="124" y="388" width="265" height="54" rx="12" fill="rgba(56,189,248,0.16)" stroke="rgba(56,189,248,0.5)" stroke-width="1.5"/>
+  <text x="256" y="422" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20" font-weight="700" fill="#38BDF8">pg_duckdb &gt;= 1.2.1</text>
+  <rect x="409" y="388" width="215" height="54" rx="12" fill="rgba(245,158,11,0.16)" stroke="rgba(251,191,36,0.5)" stroke-width="1.5"/>
+  <text x="516" y="422" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20" font-weight="700" fill="#FBBF24">Ref 1.2.2</text>
+  <rect x="644" y="388" width="230" height="54" rx="12" fill="rgba(163,230,53,0.15)" stroke="rgba(163,230,53,0.48)" stroke-width="1.5"/>
+  <text x="759" y="422" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20" font-weight="700" fill="#A3E635">DuckDB v2.0.1</text>
+  <rect x="894" y="388" width="180" height="54" rx="12" fill="rgba(248,250,252,0.1)" stroke="rgba(248,250,252,0.3)" stroke-width="1.5"/>
+  <text x="984" y="422" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20" font-weight="700" fill="#F8FAFC">PG 15–19</text>
+  <text x="124" y="504" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="19" font-weight="500" fill="#94A3B8">pg_mooncake v0.3.4 · duckdb_mooncake v0.0.5 · moonlink v0.3.0-pgsty.2</text>
+</svg>

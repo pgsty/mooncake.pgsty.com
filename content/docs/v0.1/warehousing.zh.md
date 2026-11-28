@@ -6,10 +6,10 @@ weight: 90
 icon: fa-solid fa-warehouse
 upstream_link: https://web.archive.org/web/20251207103729/https://docs.mooncake.dev/pg/0.1/Use-cases/Warehousing
 aliases:
-  - "/zh/pg/0.1/Use-cases/Warehousing/"
-  - "/zh/0.1/Use-cases/Warehousing/"
-  - "/zh/pg/0.1/use-cases/warehousing/"
-  - "/zh/0.1/use-cases/warehousing/"
+  - "/pg/0.1/Use-cases/Warehousing/"
+  - "/0.1/Use-cases/Warehousing/"
+  - "/pg/0.1/use-cases/warehousing/"
+  - "/0.1/use-cases/warehousing/"
 ---
 
 > [!WARNING] `pg_mooncake v0.1` 历史归档文档（Delta Lake 引擎）

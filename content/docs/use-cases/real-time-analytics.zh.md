@@ -6,7 +6,7 @@ weight: 10
 icon: fa-solid fa-bolt
 upstream_link: https://web.archive.org/web/20260124122604/https://docs.mooncake.dev/pg/use-cases/real-time-analytics
 aliases:
-  - "/zh/pg/use-cases/real-time-analytics/"
+  - "/pg/use-cases/real-time-analytics/"
 ---
 
 如果你正在 PostgreSQL 业务表上运行缓慢的分析查询（例如实时报表看板、面向客户的统计指标、多维聚合查询），`pg_mooncake` 提供了一条极简的加速路径：

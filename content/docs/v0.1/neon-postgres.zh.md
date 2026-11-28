@@ -6,10 +6,10 @@ weight: 35
 icon: fa-solid fa-server
 upstream_link: https://web.archive.org/web/20251207100421/https://docs.mooncake.dev/pg/0.1/get-started/Neon-postgres
 aliases:
-  - "/zh/pg/0.1/get-started/Neon-postgres/"
-  - "/zh/0.1/get-started/Neon-postgres/"
-  - "/zh/pg/0.1/get-started/neon-postgres/"
-  - "/zh/0.1/get-started/neon-postgres/"
+  - "/pg/0.1/get-started/Neon-postgres/"
+  - "/0.1/get-started/Neon-postgres/"
+  - "/pg/0.1/get-started/neon-postgres/"
+  - "/0.1/get-started/neon-postgres/"
 ---
 
 > [!WARNING] `pg_mooncake v0.1` 历史归档文档（Delta Lake 引擎）

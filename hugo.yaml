@@ -405,7 +405,7 @@ outputs:
 params:
   description: "pg_mooncake adds real-time columnstore mirror tables and Apache Iceberg v2 lakehouse storage to PostgreSQL, powered by Moonlink and DuckDB, maintained by the Pigsty community."
   logo: img/mooncake.svg
-  version: 0.3.0
+  version: 0.3.4
   copyright:
     authors: '[Mooncake Labs](https://github.com/Mooncake-Labs) & [PGSTY](https://pigsty.io/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)'
     from_year: 2024

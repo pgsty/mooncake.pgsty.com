@@ -21,7 +21,7 @@ columns:
       - { label: "v0.1 Archive", url: "docs/v0.1/" }
   - title: "Project & Blog"
     links:
-      - { label: "Engineering Blog", url: "blog/post/" }
+      - { label: "Engineering Blog", url: "blog/" }
       - { label: "Release Notes", url: "release/" }
       - { label: "About & License", url: "docs/about/" }
       - { label: "Attribution", url: "docs/about/attribution/" }

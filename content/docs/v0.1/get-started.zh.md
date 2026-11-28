@@ -6,8 +6,8 @@ weight: 20
 icon: fa-solid fa-rocket
 upstream_link: https://web.archive.org/web/20251207105139/https://docs.mooncake.dev/pg/0.1/get-started/
 aliases:
-  - "/zh/pg/0.1/get-started/"
-  - "/zh/0.1/get-started/"
+  - "/pg/0.1/get-started/"
+  - "/0.1/get-started/"
 ---
 
 > [!WARNING] `pg_mooncake v0.1` 历史归档文档（Delta Lake 引擎）

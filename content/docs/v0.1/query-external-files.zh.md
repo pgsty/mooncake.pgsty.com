@@ -6,8 +6,8 @@ weight: 65
 icon: fa-solid fa-folder-open
 upstream_link: https://web.archive.org/web/20251207090831/https://docs.mooncake.dev/pg/0.1/reference/query-external-files
 aliases:
-  - "/zh/pg/0.1/reference/query-external-files/"
-  - "/zh/0.1/reference/query-external-files/"
+  - "/pg/0.1/reference/query-external-files/"
+  - "/0.1/reference/query-external-files/"
 ---
 
 > [!WARNING] `pg_mooncake v0.1` 历史归档文档（Delta Lake 引擎）

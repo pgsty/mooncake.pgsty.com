@@ -1,5 +1,5 @@
 ---
-title: "pg_mooncake 0.3.0: First PGSTY Release with DuckDB 2.0, pgrx 0.19.3, and PostgreSQL 14–18 Support"
+title: "pg_mooncake 0.3.0: First PGSTY Release with DuckDB 2.0 & PG 14–18"
 date: 2026-11-05
 description: "pg_mooncake 0.3.0 (together with duckdb_mooncake v0.0.2 and moonlink v0.0.1) is the first release maintained by PGSTY, delivering DuckDB 2.0 / pg_duckdb 1.2.0 compatibility, pgrx 0.19.3 across PostgreSQL 14–18, LSN-consistent columnstore snapshots, and a full RustSec dependency security audit."
 author: "[Ruohang Feng](https://vonng.com/en/) · [PGSTY](https://pgsty.com)"
@@ -8,16 +8,16 @@ authors:
 images:
   - "/blog/covers/pg-mooncake-0.3.0.svg"
 tags:
-  - "release"
   - "pg_mooncake"
-  - "duckdb_mooncake"
-  - "moonlink"
-  - "iceberg"
+  - "release"
+  - "security"
+release_url: "https://github.com/pgsty/pg_mooncake/releases/tag/v0.3.0"
 upstream_source: ""
 upstream_link: ""
 aliases: [/blog/release/pg-mooncake-0.3.0/]
 ---
 
+{{< release-card >}}
 **`pg_mooncake 0.3.0`** — released alongside **`duckdb_mooncake v0.0.2`** and **`moonlink v0.0.1`** — is the first release of the Mooncake real-time analytics suite maintained by [**PGSTY**](https://github.com/pgsty):
 
 - **[`pgsty/pg_mooncake v0.3.0`](https://github.com/pgsty/pg_mooncake/releases/tag/v0.3.0)** (`MIT`)

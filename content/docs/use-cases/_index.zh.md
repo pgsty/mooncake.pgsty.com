@@ -6,7 +6,7 @@ weight: 40
 icon: fa-solid fa-diagram-project
 upstream_link: https://web.archive.org/web/20260124111154/https://docs.mooncake.dev/pg/use-cases/
 aliases:
-  - "/zh/pg/use-cases/"
+  - "/pg/use-cases/"
 ---
 
 无需引入 Kafka、Debezium 或外部独立数仓，`pg_mooncake` 即可在 PostgreSQL 内部直接支撑以下四种高价值分析架构模式：

@@ -6,8 +6,8 @@ weight: 70
 icon: fa-solid fa-magnifying-glass-chart
 upstream_link: https://web.archive.org/web/20251207085301/https://docs.mooncake.dev/pg/0.1/reference/query-shapes
 aliases:
-  - "/zh/pg/0.1/reference/query-shapes/"
-  - "/zh/0.1/reference/query-shapes/"
+  - "/pg/0.1/reference/query-shapes/"
+  - "/0.1/reference/query-shapes/"
 ---
 
 > [!WARNING] `pg_mooncake v0.1` 历史归档文档（Delta Lake 引擎）

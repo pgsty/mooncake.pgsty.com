@@ -1,13 +1,12 @@
 ---
-title: "pg_mooncake v0.2: what we're cooking"
+title: "pg_mooncake 0.2: Columnstore Mirrors & Real-Time Logical Replication"
 date: 2025-02-11
 description: "The release where out-of-the-box analytics becomes reality: logical replication into columnstore tables, rowstore write buffering, and Apache Iceberg."
 author: "[Pranav Aurora](https://github.com/paurora17) · [Mooncake Labs](https://github.com/Mooncake-Labs)"
 authors: ["pranav-aurora"]
 tags:
-  - "release"
   - "pg_mooncake"
-  - "moonlink"
+  - "release"
   - "iceberg"
 upstream_link: "https://www.mooncake.dev/blog/pgmooncake-v02discussion"
 upstream_copyright: "© 2025 Pranav Aurora (Mooncake Labs Inc.)"
@@ -20,7 +19,7 @@ images: ["/blog/covers/pgmooncake-v02discussion.svg"]
 
 With v0.1, we proved that Postgres can deliver great analytics performance. Our approach combined two key pieces—DuckDB vectorized engine and a columnstore table—making [`pg_mooncake`](/docs/intro/) the only extension in Postgres that integrates both.
 
-The results speak for themselves: `pg_mooncake` ranks in [ClickBench's top 10](/blog/post/clickbench-v0.1/), and we built the fastest Parquet-based engine along the way.
+The results speak for themselves: `pg_mooncake` ranks in [ClickBench's top 10](/blog/clickbench-v0.1/), and we built the fastest Parquet-based engine along the way.
 
 Now, with v0.2, we're tackling the next big challenge; we call it **out-of-the-box analytics**.
 
@@ -60,4 +59,4 @@ This is a major unlock, making columnstore tables viable for high-concurrency OL
 
 1. **User-facing analytics with Postgres** – Full ORM support, joins with regular Postgres tables, and only 1 system to manage.
 2. **Logs, chat history, time series** – Optimized for high-rate ingest with the benefits of Parquet compression and low storage costs.
-3. **Complete Data Lake out of the box** – Postgres + `pg_mooncake` writing data transactionally to Apache Iceberg, combined with the fastest Parquet-based execution with [file skipping and segment elimination](/blog/post/duckdb-parquet/).
+3. **Complete Data Lake out of the box** – Postgres + `pg_mooncake` writing data transactionally to Apache Iceberg, combined with the fastest Parquet-based execution with [file skipping and segment elimination](/blog/duckdb-parquet/).

@@ -6,10 +6,10 @@ weight: 80
 icon: fa-solid fa-box-archive
 upstream_link: https://web.archive.org/web/20251207093226/https://docs.mooncake.dev/pg/0.1/Use-cases/Archiving
 aliases:
-  - "/zh/pg/0.1/Use-cases/Archiving/"
-  - "/zh/0.1/Use-cases/Archiving/"
-  - "/zh/pg/0.1/use-cases/archiving/"
-  - "/zh/0.1/use-cases/archiving/"
+  - "/pg/0.1/Use-cases/Archiving/"
+  - "/0.1/Use-cases/Archiving/"
+  - "/pg/0.1/use-cases/archiving/"
+  - "/0.1/use-cases/archiving/"
 ---
 
 > [!WARNING] `pg_mooncake v0.1` 历史归档文档（Delta Lake 引擎）

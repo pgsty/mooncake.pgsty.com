@@ -6,8 +6,8 @@ weight: 45
 icon: fa-solid fa-code
 upstream_link: https://web.archive.org/web/20260124114208/https://docs.mooncake.dev/pg/0.1/reference/columnstore-ddl
 aliases:
-  - "/zh/pg/0.1/reference/columnstore-ddl/"
-  - "/zh/0.1/reference/columnstore-ddl/"
+  - "/pg/0.1/reference/columnstore-ddl/"
+  - "/0.1/reference/columnstore-ddl/"
 ---
 
 > [!WARNING] `pg_mooncake v0.1` 历史归档文档（Delta Lake 引擎）

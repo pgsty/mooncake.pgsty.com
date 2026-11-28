@@ -6,8 +6,8 @@ weight: 20
 icon: fa-solid fa-rocket
 upstream_link: https://web.archive.org/web/20260124103940/https://docs.mooncake.dev/pg/get-started/
 aliases:
-  - "/zh/pg/get-started/"
-  - "/zh/get-started/"
+  - "/pg/get-started/"
+  - "/get-started/"
 ---
 
 本指南介绍如何在 **PostgreSQL 14、15、16、17 与 18** 上安装 **`pg_mooncake`（`v0.3.0`）**（内嵌 [`moonlink`（`v0.0.1`）](/zh/docs/intro/moonlink/) 与 [`duckdb_mooncake`（`v0.0.2`）](/zh/docs/intro/duckdb-mooncake/)）及其依赖的 **`pg_duckdb`（`v1.2.0`）**。

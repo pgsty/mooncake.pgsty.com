@@ -1,26 +1,25 @@
 ---
-title: "pg_mooncake v0.2 架构前瞻：开箱即用的实时列存与逻辑复制"
+title: "pg_mooncake 0.2：实时列存镜像与逻辑复制架构前瞻"
 date: 2025-02-11
 description: "让开箱即用的 Postgres 实时分析成为现实：基于逻辑复制的堆表到列存表同步、高频小批量写入缓冲与 Apache Iceberg 集成。"
 author: "[Pranav Aurora](https://github.com/paurora17) · [Mooncake Labs](https://github.com/Mooncake-Labs)"
 authors: ["pranav-aurora"]
 tags:
-  - "release"
   - "pg_mooncake"
-  - "moonlink"
+  - "release"
   - "iceberg"
 upstream_link: "https://www.mooncake.dev/blog/pgmooncake-v02discussion"
 upstream_copyright: "© 2025 Pranav Aurora (Mooncake Labs Inc.)"
 aliases:
-  - "/zh/blog/pgmooncake-v02discussion/"
-  - "/zh/blog/post/pgmooncake-v02discussion/"
+  - "/blog/pgmooncake-v02discussion/"
+  - "/blog/post/pgmooncake-v02discussion/"
   - /blog/release/pgmooncake-v02discussion/
 images: ["/blog/covers/pgmooncake-v02discussion.svg"]
 ---
 
 在 v0.1 中，我们证明了 PostgreSQL 完全能够提供顶级的分析性能。通过将 DuckDB 向量化执行引擎与列存表相结合，[`pg_mooncake`](/zh/docs/intro/) 成为了 Postgres 生态中唯一同时集成这两大能力的扩展。
 
-实测成绩说明了一切：`pg_mooncake` 闯入了 [ClickBench 全球前十](/zh/blog/post/clickbench-v0.1/)，并打造出了最快的基于 Parquet 的执行引擎。
+实测成绩说明了一切：`pg_mooncake` 闯入了 [ClickBench 全球前十](/zh/blog/clickbench-v0.1/)，并打造出了最快的基于 Parquet 的执行引擎。
 
 现在，在 v0.2 中，我们正在攻克下一个核心挑战——我们称之为**“开箱即用的分析（Out-of-the-Box Analytics）”**。
 
@@ -56,4 +55,4 @@ images: ["/blog/covers/pgmooncake-v02discussion.svg"]
 
 1. **面向用户的实时分析（User-Facing Analytics）** —— 完整的 ORM 支持、与普通 Postgres 表直接 JOIN、只需运维一套数据库；
 2. **日志、对话历史与时序数据** —— 针对高频追加写入深度优化，兼具 Parquet 高压缩率与低存储成本；
-3. **开箱即用的开放数据湖仓** —— 将 Postgres 变身为实时生成 Apache Iceberg 快照的引擎，并配合具备[文件跳过与行组裁剪能力](/zh/blog/post/duckdb-parquet/)的极速 Parquet 执行引擎。
+3. **开箱即用的开放数据湖仓** —— 将 Postgres 变身为实时生成 Apache Iceberg 快照的引擎，并配合具备[文件跳过与行组裁剪能力](/zh/blog/duckdb-parquet/)的极速 Parquet 执行引擎。

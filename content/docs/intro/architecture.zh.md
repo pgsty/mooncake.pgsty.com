@@ -6,8 +6,8 @@ weight: 10
 icon: fa-solid fa-sitemap
 upstream_link: https://web.archive.org/web/20260124104610/https://docs.mooncake.dev/pg/intro/architecture
 aliases:
-  - "/zh/pg/intro/architecture/"
-  - "/zh/intro/architecture/"
+  - "/pg/intro/architecture/"
+  - "/intro/architecture/"
 ---
 
 `pg_mooncake`（`v0.3.0`）在单个 PostgreSQL 实例内部深度融合了三个核心组件：

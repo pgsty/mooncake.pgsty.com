@@ -6,7 +6,7 @@ weight: 40
 icon: fa-solid fa-file-waveform
 upstream_link: https://web.archive.org/web/20260124121327/https://docs.mooncake.dev/pg/use-cases/logging
 aliases:
-  - "/zh/pg/use-cases/logging/"
+  - "/pg/use-cases/logging/"
 ---
 
 在传统架构中，人们很少使用 PostgreSQL 承载大规模日志分析，因为行存堆表与索引的磁盘占用增长极快，且对数千万条日志执行全表聚合扫描非常缓慢。

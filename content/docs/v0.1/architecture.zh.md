@@ -6,8 +6,8 @@ weight: 10
 icon: fa-solid fa-sitemap
 upstream_link: https://web.archive.org/web/20260124120319/https://docs.mooncake.dev/pg/0.1/intro/architecture
 aliases:
-  - "/zh/pg/0.1/intro/architecture/"
-  - "/zh/0.1/intro/architecture/"
+  - "/pg/0.1/intro/architecture/"
+  - "/0.1/intro/architecture/"
 ---
 
 > [!WARNING] `pg_mooncake v0.1` 历史归档文档（Delta Lake 引擎）

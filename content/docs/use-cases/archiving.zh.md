@@ -6,8 +6,8 @@ weight: 20
 icon: fa-solid fa-box-archive
 upstream_link: https://web.archive.org/web/20251207100724/https://docs.mooncake.dev/pg/use-cases/archiving
 aliases:
-  - "/zh/pg/use-cases/archiving/"
-  - "/zh/reference/archive-into-columnstore/"
+  - "/pg/use-cases/archiving/"
+  - "/reference/archive-into-columnstore/"
 ---
 
 `pg_mooncake` 的列存镜像表将数据写为高压缩比的 Parquet 文件（保存在本地磁盘或 AWS S3 / Cloudflare R2 对象存储上），使你能够在 PostgreSQL 行存中仅保留近期热分区，同时在列存镜像中以极低成本持久化保留完整的历史数据。

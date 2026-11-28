@@ -9,21 +9,16 @@ sections:
   - cta
 
 hero:
-  eyebrow: pg_mooncake 0.3.0 · PostgreSQL 14–18 · DuckDB 2.0 与 Apache Iceberg v2
+  eyebrow: 实时列存与湖仓引擎 · 为 PostgreSQL 而生
   title_lines:
-    - 实时列存与湖仓引擎
-    - 为 PostgreSQL 而生
-  title_size: 3.6rem
-  lead: >-
-    基于 `moonlink` 逻辑复制 CDC、`pg_duckdb` 向量化执行引擎与开放 Apache Iceberg v2 存储格式，
-    为 PostgreSQL 行存表提供亚秒级同步的实时列存镜像表。
-  note: 'Fork 自 [Mooncake Labs](https://github.com/Mooncake-Labs/pg_mooncake) · 现由 [PGSTY](https://pigsty.cc/) 社区维护 · [MIT 与 BSL-1.1 链接豁免许可](/zh/docs/about/license/)'
+    - PGSTY MOONCAKE
+  title_size: 3.4rem
+  lead: 为 PostgreSQL 提供亚秒级实时列存镜像与 Apache Iceberg 湖仓表，由 Moonlink 逻辑复制与 DuckDB 2.0 驱动。
+  note: 'v0.3.4 · PostgreSQL 15–19 · DuckDB 2.0 · [MIT 与 BSL-1.1 豁免许可](/zh/docs/about/license/)'
   image:
     light: img/mooncake-architecture-light.svg
     dark: img/mooncake-architecture-dark.svg
-    alt: >-
-      Mooncake 架构图：PostgreSQL 行存表 WAL 日志实时流入 Moonlink 内存 Arrow 缓冲区与 Parquet 文件，
-      由 pg_duckdb 与 duckdb_mooncake 执行向量化查询，或导出为 Apache Iceberg v2 湖仓表。
+    alt: Mooncake 架构图：PostgreSQL 行存表 WAL 日志实时流入 Moonlink 内存 Arrow 缓冲区与 Parquet 文件，由 pg_duckdb 与 duckdb_mooncake 执行向量化查询，或导出为 Apache Iceberg 湖仓表。
   media:
     ratio: 1.24fr 0.76fr
     max_width: 440px
@@ -42,8 +37,8 @@ hero:
       icon: fa-solid fa-sitemap
       style: ghost
   detail:
-    label: 了解 pg_mooncake 0.3.0 新特性
-    url: /release/pg-mooncake-0.3.0/
+    label: 了解 pg_mooncake 0.3.4 新特性
+    url: /release/pg-mooncake-0.3.4/
 
 metrics:
   eyebrow: 实时 HTAP 与湖仓一体性能
@@ -269,7 +264,7 @@ faq:
 
 cta:
   title: 准备好在 PostgreSQL 中开启实时列存与湖仓分析了吗？
-  desc: 阅读快速开始指南，查阅 SQL 参考手册，或深入了解 v0.3.0 发布说明。
+  desc: 阅读快速开始指南，查阅 SQL 参考手册，或深入了解最新 v0.3.4 发布说明。
   actions:
     - label: 快速开始
       url: /docs/getting-started/
@@ -279,7 +274,7 @@ cta:
       url: /docs/reference/
       icon: fa-solid fa-code
       style: ghost
-    - label: v0.3.0 发布说明
-      url: /release/pg-mooncake-0.3.0/
+    - label: v0.3.4 发布说明
+      url: /release/pg-mooncake-0.3.4/
       icon: fa-solid fa-tag
       style: ghost

@@ -6,8 +6,8 @@ weight: 30
 icon: fa-solid fa-code
 upstream_link: https://web.archive.org/web/20251207105147/https://docs.mooncake.dev/pg/reference/
 aliases:
-  - "/zh/pg/reference/"
-  - "/zh/reference/"
+  - "/pg/reference/"
+  - "/reference/"
 ---
 
 本节提供 **`pg_mooncake`（`v0.3.0`）** 暴露的全部 SQL 存储过程、表状态查询函数、表访问方法（TAM）以及 PostgreSQL GUC 配置参数的完整参考。

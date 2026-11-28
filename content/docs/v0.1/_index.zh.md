@@ -6,10 +6,10 @@ weight: 50
 icon: fa-solid fa-box-archive
 upstream_link: https://web.archive.org/web/20251207094131/https://docs.mooncake.dev/pg/0.1/intro/
 aliases:
-  - "/zh/pg/0.1/"
-  - "/zh/pg/0.1/intro/"
-  - "/zh/0.1/"
-  - "/zh/0.1/intro/"
+  - "/pg/0.1/"
+  - "/pg/0.1/intro/"
+  - "/0.1/"
+  - "/0.1/intro/"
 ---
 
 > [!WARNING] `pg_mooncake v0.1` 历史归档文档（Delta Lake 引擎）

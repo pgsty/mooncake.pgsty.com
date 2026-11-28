@@ -6,8 +6,8 @@ weight: 30
 icon: fa-solid fa-cloud
 upstream_link: https://web.archive.org/web/20251207105746/https://docs.mooncake.dev/pg/reference/iceberg
 aliases:
-  - "/zh/pg/reference/iceberg/"
-  - "/zh/reference/iceberg/"
+  - "/pg/reference/iceberg/"
+  - "/reference/iceberg/"
 ---
 
 `pg_mooncake`（`v0.3.0`）中的每一张列存镜像表均由 [`moonlink`](/zh/docs/intro/moonlink/) 驱动，底层数据存储为标准的 **Parquet** 文件，并自动维护 **Apache Iceberg v2** 表元数据。

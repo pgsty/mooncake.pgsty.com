@@ -9,21 +9,20 @@ sections:
   - cta
 
 hero:
-  eyebrow: pg_mooncake 0.3.0 · PostgreSQL 14–18 · DuckDB 2.0 & Apache Iceberg v2
+  eyebrow: Real-Time Columnstore Built for PostgreSQL
   title_lines:
-    - Real-Time Columnstore
-    - Built for PostgreSQL
-  title_size: 3.6rem
+    - PGSTY MOONCAKE
+  title_size: 3.4rem
   lead: >-
-    Create sub-second columnar mirrors of PostgreSQL tables powered by
-    `moonlink` logical replication, `pg_duckdb` vectorized execution, and open Apache Iceberg v2 storage.
-  note: 'Forked from [Mooncake Labs](https://github.com/Mooncake-Labs/pg_mooncake), now maintained by [PGSTY](https://pgsty.com/) · [MIT & BSL-1.1 Exception](/docs/about/license/)'
+    Sub-second columnar mirrors and Apache Iceberg lakehouse tables for PostgreSQL,
+    powered by Moonlink CDC and DuckDB 2.0.
+  note: 'v0.3.4 · PostgreSQL 15–19 · DuckDB 2.0 · [MIT & BSL-1.1 Exception](/docs/about/license/)'
   image:
     light: img/mooncake-architecture-light.svg
     dark: img/mooncake-architecture-dark.svg
     alt: >-
       Mooncake architecture: PostgreSQL rowstore WAL streams into Moonlink in-memory Arrow buffers
-      and Parquet files, queried via pg_duckdb and duckdb_mooncake or exported as Apache Iceberg v2 tables.
+      and Parquet files, queried via pg_duckdb and duckdb_mooncake or exported as Apache Iceberg tables.
   media:
     ratio: 1.24fr 0.76fr
     max_width: 440px
@@ -42,8 +41,8 @@ hero:
       icon: fa-solid fa-sitemap
       style: ghost
   detail:
-    label: What's new in pg_mooncake 0.3.0
-    url: /release/pg-mooncake-0.3.0/
+    label: What's new in pg_mooncake 0.3.4
+    url: /release/pg-mooncake-0.3.4/
 
 metrics:
   eyebrow: Real-Time HTAP & Lakehouse Performance
@@ -152,7 +151,7 @@ capabilities:
       bullets:
         - 'Writes standard **Apache Iceberg v2** metadata to local disk, S3, or R2'
         - 'Query external Parquet, CSV, Iceberg, and Delta Lake files inside Postgres'
-        - ' Partition-archiving pattern: drop old Postgres partitions, keep full history in S3'
+        - 'Partition-archiving pattern: drop old Postgres partitions, keep full history in S3'
       value: Bridge operational Postgres and your cloud lakehouse without external pipelines.
       visual:
         type: code
@@ -275,7 +274,7 @@ faq:
 
 cta:
   title: Ready to run real-time columnar analytics in PostgreSQL?
-  desc: Follow the Getting Started guide, explore the SQL reference, or read the v0.3.0 release notes.
+  desc: Follow the Getting Started guide, explore the SQL reference, or read the latest v0.3.4 release notes.
   actions:
     - label: Getting Started
       url: /docs/getting-started/
@@ -286,6 +285,6 @@ cta:
       icon: fa-solid fa-code
       style: ghost
     - label: Release Notes
-      url: /release/pg-mooncake-0.3.0/
+      url: /release/pg-mooncake-0.3.4/
       icon: fa-solid fa-tag
       style: ghost

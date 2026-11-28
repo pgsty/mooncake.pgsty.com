@@ -6,9 +6,9 @@ weight: 40
 icon: fa-solid fa-folder-open
 upstream_link: https://web.archive.org/web/20251207105427/https://docs.mooncake.dev/pg/reference/query-data-lake
 aliases:
-  - "/zh/pg/reference/query-data-lake/"
-  - "/zh/reference/query-data-lake/"
-  - "/zh/reference/query-external-files/"
+  - "/pg/reference/query-data-lake/"
+  - "/reference/query-data-lake/"
+  - "/reference/query-external-files/"
 ---
 
 由于 `pg_mooncake`（`v0.3.0`）通过 **`pg_duckdb 1.2.0`** 内嵌了 **DuckDB `v2.0.0`** 引擎，你可以在不将数据事先导入本地堆表的情况下，直接从 PostgreSQL 查询外部数据湖（本地磁盘、AWS S3、Cloudflare R2、GCS、HTTP 或 HuggingFace `hf://` 数据集）中的文件。

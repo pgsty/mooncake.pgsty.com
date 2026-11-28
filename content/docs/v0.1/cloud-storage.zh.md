@@ -6,10 +6,10 @@ weight: 30
 icon: fa-solid fa-cloud
 upstream_link: https://web.archive.org/web/20251207090357/https://docs.mooncake.dev/pg/0.1/get-started/Cloud-storage
 aliases:
-  - "/zh/pg/0.1/get-started/Cloud-storage/"
-  - "/zh/0.1/get-started/Cloud-storage/"
-  - "/zh/pg/0.1/get-started/cloud-storage/"
-  - "/zh/0.1/get-started/cloud-storage/"
+  - "/pg/0.1/get-started/Cloud-storage/"
+  - "/0.1/get-started/Cloud-storage/"
+  - "/pg/0.1/get-started/cloud-storage/"
+  - "/0.1/get-started/cloud-storage/"
 ---
 
 > [!WARNING] `pg_mooncake v0.1` 历史归档文档（Delta Lake 引擎）

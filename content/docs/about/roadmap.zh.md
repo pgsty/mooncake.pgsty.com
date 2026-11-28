@@ -7,8 +7,8 @@ icon: "fa-solid fa-road"
 upstream_source: "docs"
 upstream_link: "https://web.archive.org/web/20251207085834/https://docs.mooncake.dev/pg/roadmap"
 aliases:
-  - /zh/pg/roadmap/
-  - /zh/roadmap/
+  - /pg/roadmap/
+  - /roadmap/
 ---
 
 > [!NOTE]

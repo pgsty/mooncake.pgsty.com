@@ -6,10 +6,10 @@ weight: 10
 icon: fa-solid fa-terminal
 upstream_link: https://web.archive.org/web/20251207105427/https://docs.mooncake.dev/pg/get-started/Hello-world
 aliases:
-  - "/zh/pg/get-started/Hello-world/"
-  - "/zh/get-started/Hello-world/"
-  - "/zh/pg/get-started/hello-world/"
-  - "/zh/get-started/hello-world/"
+  - "/pg/get-started/Hello-world/"
+  - "/get-started/Hello-world/"
+  - "/pg/get-started/hello-world/"
+  - "/get-started/hello-world/"
 ---
 
 本教程将带你体验 `pg_mooncake` 的核心操作流程：创建标准的 PostgreSQL 行存表，创建实时同步的列存镜像表（`USING mooncake`），执行事务级 `INSERT`、`UPDATE`、`DELETE` 与 `ROLLBACK`，以及在列存镜像表与常规行存表之间执行混合 `JOIN` 查询。

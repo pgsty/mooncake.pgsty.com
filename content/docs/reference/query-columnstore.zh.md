@@ -6,9 +6,9 @@ weight: 20
 icon: fa-solid fa-magnifying-glass-chart
 upstream_link: https://web.archive.org/web/20251207105427/https://docs.mooncake.dev/pg/reference/query-columnstore
 aliases:
-  - "/zh/pg/reference/query-columnstore/"
-  - "/zh/reference/query-columnstore/"
-  - "/zh/reference/query-shapes/"
+  - "/pg/reference/query-columnstore/"
+  - "/reference/query-columnstore/"
+  - "/reference/query-shapes/"
 ---
 
 通过 `CALL mooncake.create_table(dst, src)` 创建的列存镜像表可以直接使用标准 PostgreSQL `SELECT` 语法进行查询。在底层，`pg_mooncake` 与 `pg_duckdb 1.2.0` 会将分析型查询自动转换并下推至内嵌的 **DuckDB `v2.0.0`** 向量化执行引擎。

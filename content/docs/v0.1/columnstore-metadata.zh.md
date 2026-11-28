@@ -6,8 +6,8 @@ weight: 50
 icon: fa-solid fa-table-list
 upstream_link: https://web.archive.org/web/20260124111848/https://docs.mooncake.dev/pg/0.1/reference/columnstore-metadata
 aliases:
-  - "/zh/pg/0.1/reference/columnstore-metadata/"
-  - "/zh/0.1/reference/columnstore-metadata/"
+  - "/pg/0.1/reference/columnstore-metadata/"
+  - "/0.1/reference/columnstore-metadata/"
 ---
 
 > [!WARNING] `pg_mooncake v0.1` 历史归档文档（Delta Lake 引擎）

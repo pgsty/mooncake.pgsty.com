@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="duckdb_mooncake v0.0.5: Pinned Durability RPC, DuckDB 2.0 CI, and Standalone SQL Tests">
+  <defs>
+    <linearGradient id="bgdm005" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#17170C"/>
+      <stop offset="55%" stop-color="#292612"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bgdm005)"/>
+  <circle cx="1020" cy="175" r="240" fill="#FACC15" fill-opacity="0.10"/>
+  <circle cx="960" cy="465" r="185" fill="#A3E635" fill-opacity="0.09"/>
+  <rect x="72" y="72" width="1056" height="486" rx="28" fill="rgba(19,24,36,0.78)" stroke="rgba(250,204,21,0.36)" stroke-width="2"/>
+  <text x="124" y="156" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20" font-weight="700" fill="#FACC15" letter-spacing="3">DUCKDB SCANNER RELEASE · 2026-11-23</text>
+  <text x="124" y="252" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="64" font-weight="800" fill="#F8FAFC">duckdb_mooncake v0.0.5</text>
+  <text x="124" y="324" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="33" font-weight="600" fill="#CBD5E1">Durability-Pinned RPC, DuckDB 2.0 CI &amp; Standalone SQL Tests</text>
+  <rect x="124" y="388" width="225" height="54" rx="12" fill="rgba(250,204,21,0.16)" stroke="rgba(250,204,21,0.5)" stroke-width="1.5"/>
+  <text x="236" y="422" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20" font-weight="700" fill="#FACC15">DuckDB v2.0.1</text>
+  <rect x="369" y="388" width="250" height="54" rx="12" fill="rgba(56,189,248,0.16)" stroke="rgba(56,189,248,0.5)" stroke-width="1.5"/>
+  <text x="494" y="422" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20" font-weight="700" fill="#38BDF8">Alpine / musl</text>
+  <rect x="639" y="388" width="250" height="54" rx="12" fill="rgba(163,230,53,0.15)" stroke="rgba(163,230,53,0.48)" stroke-width="1.5"/>
+  <text x="764" y="422" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20" font-weight="700" fill="#A3E635">SQLLogicTest</text>
+  <rect x="909" y="388" width="165" height="54" rx="12" fill="rgba(248,250,252,0.1)" stroke="rgba(248,250,252,0.3)" stroke-width="1.5"/>
+  <text x="991" y="422" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20" font-weight="700" fill="#F8FAFC">bae6634b</text>
+  <text x="124" y="504" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="19" font-weight="500" fill="#94A3B8">pgsty/duckdb_mooncake v0.0.5 · Moonlink v0.3.0-pgsty.2 · mooncake.pgsty.com</text>
+</svg>

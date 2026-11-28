@@ -6,7 +6,7 @@ weight: 30
 icon: fa-solid fa-cloud
 upstream_link: https://web.archive.org/web/20251207090603/https://docs.mooncake.dev/pg/use-cases/lakehouse
 aliases:
-  - "/zh/pg/use-cases/lakehouse/"
+  - "/pg/use-cases/lakehouse/"
 ---
 
 **湖仓一体（Lakehouse）**架构将数据以开放表格式（**Apache Iceberg** 或 **Delta Lake**）统一存储在对象存储上，使多个计算引擎——PostgreSQL、DuckDB、Apache Spark、Snowflake、Trino 以及 Python（Polars / PyIceberg）——能够共享同一份数据，而无需反复拷贝。

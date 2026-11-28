@@ -6,8 +6,8 @@ weight: 40
 icon: fa-solid fa-book-open
 upstream_link: https://web.archive.org/web/20251207093616/https://docs.mooncake.dev/pg/0.1/reference/
 aliases:
-  - "/zh/pg/0.1/reference/"
-  - "/zh/0.1/reference/"
+  - "/pg/0.1/reference/"
+  - "/0.1/reference/"
 ---
 
 > [!WARNING] `pg_mooncake v0.1` 历史归档文档（Delta Lake 引擎）

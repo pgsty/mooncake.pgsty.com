@@ -1,12 +1,12 @@
 ---
-title: "The easiest way to Analytics in Postgres: pg_mooncake v0.1"
+title: "pg_mooncake 0.1: Native Columnstore Tables & DuckDB Analytics"
 date: 2025-01-11
 description: "pg_mooncake comes out of beta, bringing native columnstore tables and DuckDB vectorized execution to Postgres."
 author: "[Mooncake Labs Team](https://github.com/Mooncake-Labs)"
 authors: ["mooncake-labs", "zhou-sun", "cheng-chen", "pranav-aurora"]
 tags:
-  - "release"
   - "pg_mooncake"
+  - "release"
   - "duckdb"
 upstream_link: "https://www.mooncake.dev/blog/pgmooncake-v01"
 upstream_copyright: "© 2025 Mooncake Labs Inc."
@@ -17,7 +17,7 @@ aliases:
 images: ["/blog/covers/pgmooncake-v01.svg"]
 ---
 
-We [announced](/blog/post/how-we-built-pgmooncake/) `pg_mooncake` to the world on Day 60.
+We [announced](/blog/how-we-built-pgmooncake/) `pg_mooncake` to the world on Day 60.
 
 Today, Day 131, `pg_mooncake` comes out of [beta](https://github.com/Mooncake-Labs/pg_mooncake/releases/tag/v0.1.0).
 
@@ -53,7 +53,7 @@ SELECT * FROM mooncake.iceberg_scan('s3://bucket/table');
 
 In v0.1, we added file statistics and skipping. Customers run time-series and analytics workloads without traditional sharding.
 
-Our [ClickBench](https://github.com/ClickHouse/ClickBench/pull/284) results land next week. (Hint: [top 10](/blog/post/clickbench-v0.1/) 🙂). Perhaps Postgres is indeed a Great Real-Time Analytics Database.
+Our [ClickBench](https://github.com/ClickHouse/ClickBench/pull/284) results land next week. (Hint: [top 10](/blog/clickbench-v0.1/) 🙂). Perhaps Postgres is indeed a Great Real-Time Analytics Database.
 
 ## Looking Ahead to v0.2
 

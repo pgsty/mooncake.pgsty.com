@@ -6,10 +6,10 @@ weight: 25
 icon: fa-solid fa-terminal
 upstream_link: https://web.archive.org/web/20260124122532/https://docs.mooncake.dev/pg/0.1/get-started/Hello-world
 aliases:
-  - "/zh/pg/0.1/get-started/Hello-world/"
-  - "/zh/0.1/get-started/Hello-world/"
-  - "/zh/pg/0.1/get-started/hello-world/"
-  - "/zh/0.1/get-started/hello-world/"
+  - "/pg/0.1/get-started/Hello-world/"
+  - "/0.1/get-started/Hello-world/"
+  - "/pg/0.1/get-started/hello-world/"
+  - "/0.1/get-started/hello-world/"
 ---
 
 > [!WARNING] `pg_mooncake v0.1` 历史归档文档（Delta Lake 引擎）

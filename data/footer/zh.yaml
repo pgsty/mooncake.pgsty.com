@@ -21,7 +21,7 @@ columns:
       - { label: "v0.1 历史归档", url: "docs/v0.1/" }
   - title: "项目与博客"
     links:
-      - { label: "工程技术博客", url: "blog/post/" }
+      - { label: "工程技术博客", url: "blog/" }
       - { label: "版本发布说明", url: "release/" }
       - { label: "关于与许可", url: "docs/about/" }
       - { label: "来源与署名", url: "docs/about/attribution/" }

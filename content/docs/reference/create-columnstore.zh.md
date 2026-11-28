@@ -6,8 +6,8 @@ weight: 10
 icon: fa-solid fa-table-columns
 upstream_link: https://web.archive.org/web/20260124121942/https://docs.mooncake.dev/pg/reference/create-columnstore
 aliases:
-  - "/zh/pg/reference/create-columnstore/"
-  - "/zh/reference/create-columnstore/"
+  - "/pg/reference/create-columnstore/"
+  - "/reference/create-columnstore/"
 ---
 
 在 `pg_mooncake` 中，列存表通过 `mooncake.create_table` 存储过程创建，作为现有 PostgreSQL 行存表（普通堆表或分区表）的**实时同步镜像（Columnstore Mirror）**运行。

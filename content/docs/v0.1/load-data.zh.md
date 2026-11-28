@@ -6,8 +6,8 @@ weight: 60
 icon: fa-solid fa-file-import
 upstream_link: https://web.archive.org/web/20260124103442/https://docs.mooncake.dev/pg/0.1/reference/load-data
 aliases:
-  - "/zh/pg/0.1/reference/load-data/"
-  - "/zh/0.1/reference/load-data/"
+  - "/pg/0.1/reference/load-data/"
+  - "/0.1/reference/load-data/"
 ---
 
 > [!WARNING] `pg_mooncake v0.1` 历史归档文档（Delta Lake 引擎）

@@ -6,8 +6,8 @@ weight: 55
 icon: fa-solid fa-sliders
 upstream_link: https://web.archive.org/web/20251207095602/https://docs.mooncake.dev/pg/0.1/reference/configurations
 aliases:
-  - "/zh/pg/0.1/reference/configurations/"
-  - "/zh/0.1/reference/configurations/"
+  - "/pg/0.1/reference/configurations/"
+  - "/0.1/reference/configurations/"
 ---
 
 > [!WARNING] `pg_mooncake v0.1` 历史归档文档（Delta Lake 引擎）
