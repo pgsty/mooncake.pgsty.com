@@ -13,11 +13,11 @@ aliases:
 
 **`mooncake.pgsty.com`** 是 [**PGSTY**](https://github.com/pgsty) 维护的 **Mooncake**（面向 PostgreSQL 与 DuckDB 的实时分析生态）分支项目的伴生文档与工程站点：
 
-| 代码仓库 | 当前标签 | 许可证 | 上游来源 | 说明 |
+| 代码仓库 | v0.3.4 采用的标签 | 许可证 | 上游来源 | 说明 |
 |:---|:---|:---|:---|:---|
-| [`pgsty/pg_mooncake`](https://github.com/pgsty/pg_mooncake) | [`v0.3.0`](https://github.com/pgsty/pg_mooncake/releases/tag/v0.3.0) | `MIT` | [`Mooncake-Labs/pg_mooncake`](https://github.com/Mooncake-Labs/pg_mooncake) | PostgreSQL 列存表扩展（基于 `pgrx 0.19.3` 与 `pg_duckdb 1.2.0`）。 |
-| [`pgsty/duckdb_mooncake`](https://github.com/pgsty/duckdb_mooncake) | [`v0.0.2`](https://github.com/pgsty/duckdb_mooncake/releases/tag/v0.0.2) | `MIT` | [`Mooncake-Labs/duckdb_mooncake`](https://github.com/Mooncake-Labs/duckdb_mooncake) | 挂载 Moonlink 实时 Iceberg 表的 DuckDB `2.0.0` 存储扩展。 |
-| [`pgsty/moonlink`](https://github.com/pgsty/moonlink) | [`v0.0.1`](https://github.com/pgsty/moonlink/releases/tag/v0.0.1) | `BSL-1.1` + 链接豁免（客户端 crate 为 `MIT`） | [`Mooncake-Labs/moonlink`](https://github.com/Mooncake-Labs/moonlink) | 将实时流式更新与 CDC 摄入 Apache Iceberg 与 Parquet 的 Rust 引擎。 |
+| [`pgsty/pg_mooncake`](https://github.com/pgsty/pg_mooncake) | [`v0.3.4`](/zh/release/pg-mooncake-0.3.4/) | `MIT` | [`Mooncake-Labs/pg_mooncake`](https://github.com/Mooncake-Labs/pg_mooncake) | PostgreSQL 列存表扩展（基于 `pgrx 0.20.0` 与 `pg_duckdb >= 1.2.1`）。 |
+| [`pgsty/duckdb_mooncake`](https://github.com/pgsty/duckdb_mooncake) | [`v0.0.5`](/zh/release/duckdb-mooncake-0.0.5/) | `MIT` | [`Mooncake-Labs/duckdb_mooncake`](https://github.com/Mooncake-Labs/duckdb_mooncake) | 挂载 Moonlink 实时 Iceberg 表的 DuckDB `2.0.1` 存储扩展。 |
+| [`pgsty/moonlink`](https://github.com/pgsty/moonlink) | [`v0.3.0-pgsty.2`](/zh/release/moonlink-0.3.0-pgsty.2/) | `BSL-1.1` + 链接豁免（客户端 crate 为 `MIT`） | [`Mooncake-Labs/moonlink`](https://github.com/Mooncake-Labs/moonlink) | 将实时流式更新与 CDC 摄入 Apache Iceberg 与 Parquet 的 Rust 引擎。 |
 {.wide .expand}
 
 ---

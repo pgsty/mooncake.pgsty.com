@@ -11,17 +11,16 @@ aliases:
   - /roadmap/
 ---
 
-> [!NOTE]
-> The roadmap items below reflect the historical upstream `pg_mooncake v0.2` design goals published at `docs.mooncake.dev/pg/roadmap`, together with the current maintenance scope of the `pgsty/pg_mooncake` fork (`v0.3.0`).
+> The upstream roadmap preserves Mooncake Labs’ v0.2 plans. The PGSTY section follows the component versions pinned by `pg_mooncake` v0.3.4. [Release and component versions](/release/pg-mooncake-0.3.4/)
 
 ---
 
 ## PGSTY Maintenance Focus (`v0.3.0+`)
 
-The [**PGSTY**](https://github.com/pgsty) fork of the Mooncake suite (`pg_mooncake v0.3.0`, `duckdb_mooncake v0.0.2`, `moonlink v0.0.1`) prioritizes long-term production stability, PostgreSQL version coverage, and security hardening:
+`pg_mooncake` v0.3.4 pins `moonlink` v0.3.0-pgsty.2 and `duckdb_mooncake` v0.0.5. Maintenance covers the following paths.
 
-1. **PostgreSQL 14–18 Compatibility**: Keeping `pg_mooncake` synchronized with current `pgrx` (`0.19.3`) across PostgreSQL 14, 15, 16, 17, and 18 on Linux (`x86_64` and `aarch64`, RHEL/Rocky EL8–EL10, Debian 12/13, Ubuntu 22.04/24.04).
-2. **DuckDB `2.0.0` & `pg_duckdb 1.2.0` Alignment**: Maintaining ABI compatibility between `pg_mooncake`, `pg_duckdb`, and `duckdb_mooncake` as DuckDB evolves its `TableCatalogEntry`, `TableFilterSet`, and `StorageExtension` APIs.
+1. **PostgreSQL 15–19.** Keep the extension building on `pgrx 0.20.0` and verify CDC ingestion and queries on each supported major.
+2. **DuckDB compatibility.** Installation and upgrade require `pg_duckdb >= 1.2.1`. The reference build uses `pg_duckdb 1.2.2` with DuckDB `2.0.1`. Build the scanner for the DuckDB version and platform used in the deployment.
 3. **Correctness & Fail-Fast Guards**: Enforcing runtime `pg_duckdb` version checks, LSN-consistent snapshot reads on columnstore tables, automatic `REPLICA IDENTITY FULL` propagation across partitioned table hierarchies, and explicit `0A000` errors on deprecated helpers.
 4. **Dependency Security Hygiene**: Regularly auditing and upgrading Rust dependencies across all three lockfiles (`pg_mooncake`, `moonlink`, `duckdb_mooncake/moonlink_ffi`) against the RustSec Advisory Database.
 

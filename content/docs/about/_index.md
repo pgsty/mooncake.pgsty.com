@@ -13,11 +13,11 @@ aliases:
 
 **`mooncake.pgsty.com`** is the companion documentation and engineering site for the [**PGSTY**](https://github.com/pgsty) forks of the **Mooncake** real-time analytics ecosystem for PostgreSQL and DuckDB:
 
-| Repository | Current Tag | License | Upstream Origin | Description |
+| Repository | Tag used by v0.3.4 | License | Upstream Origin | Description |
 |:---|:---|:---|:---|:---|
-| [`pgsty/pg_mooncake`](https://github.com/pgsty/pg_mooncake) | [`v0.3.0`](https://github.com/pgsty/pg_mooncake/releases/tag/v0.3.0) | `MIT` | [`Mooncake-Labs/pg_mooncake`](https://github.com/Mooncake-Labs/pg_mooncake) | Columnstore table extension for PostgreSQL (`pgrx 0.19.3`, `pg_duckdb 1.2.0`). |
-| [`pgsty/duckdb_mooncake`](https://github.com/pgsty/duckdb_mooncake) | [`v0.0.2`](https://github.com/pgsty/duckdb_mooncake/releases/tag/v0.0.2) | `MIT` | [`Mooncake-Labs/duckdb_mooncake`](https://github.com/Mooncake-Labs/duckdb_mooncake) | DuckDB `2.0.0` storage extension attaching to Moonlink real-time Iceberg tables. |
-| [`pgsty/moonlink`](https://github.com/pgsty/moonlink) | [`v0.0.1`](https://github.com/pgsty/moonlink/releases/tag/v0.0.1) | `BSL-1.1` + Exception (`MIT` client crates) | [`Mooncake-Labs/moonlink`](https://github.com/Mooncake-Labs/moonlink) | Rust engine ingesting real-time streaming updates and CDC into Apache Iceberg and Parquet. |
+| [`pgsty/pg_mooncake`](https://github.com/pgsty/pg_mooncake) | [`v0.3.4`](/release/pg-mooncake-0.3.4/) | `MIT` | [`Mooncake-Labs/pg_mooncake`](https://github.com/Mooncake-Labs/pg_mooncake) | Columnstore table extension for PostgreSQL (`pgrx 0.20.0`, `pg_duckdb >= 1.2.1`). |
+| [`pgsty/duckdb_mooncake`](https://github.com/pgsty/duckdb_mooncake) | [`v0.0.5`](/release/duckdb-mooncake-0.0.5/) | `MIT` | [`Mooncake-Labs/duckdb_mooncake`](https://github.com/Mooncake-Labs/duckdb_mooncake) | DuckDB `2.0.1` storage extension attaching to Moonlink real-time Iceberg tables. |
+| [`pgsty/moonlink`](https://github.com/pgsty/moonlink) | [`v0.3.0-pgsty.2`](/release/moonlink-0.3.0-pgsty.2/) | `BSL-1.1` + Exception (`MIT` client crates) | [`Mooncake-Labs/moonlink`](https://github.com/Mooncake-Labs/moonlink) | Rust engine ingesting real-time streaming updates and CDC into Apache Iceberg and Parquet. |
 {.wide .expand}
 
 ---

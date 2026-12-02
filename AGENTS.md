@@ -2,14 +2,14 @@
 
 ## 1. Mission & Identity
 
-This repository builds **`https://mooncake.pgsty.com/`**, the companion documentation and engineering blog website for **`pgsty/pg_mooncake`** (`v0.3.0`), **`pgsty/duckdb_mooncake`** (`v0.0.2`), and **`pgsty/moonlink`** (`v0.0.1`).
+This repository maintains the Mooncake companion site for `pg_mooncake`, `duckdb_mooncake` and `moonlink`. Use the tagged `pg_mooncake` submodule revisions and the matching note under `content/release/` to identify the supported combination.
 
 - **Framework**: Hugo Extended `0.168.0` + Go `1.27.3` + `github.com/pgsty/oink v1.5.1`
 - **Upstream Docs Source**: Historical `https://docs.mooncake.dev/` snapshot (`https://web.archive.org/web/20251207085834/https://docs.mooncake.dev/pg/intro/`)
 - **Code Repositories**:
-  - `https://github.com/pgsty/pg_mooncake` (`/Users/vonng/pgsty/pg_mooncake`, tag `v0.3.0`, `MIT`)
-  - `https://github.com/pgsty/duckdb_mooncake` (`/Users/vonng/pgsty/duckdb_mooncake`, tag `v0.0.2`, `MIT`)
-  - `https://github.com/pgsty/moonlink` (`/Users/vonng/pgsty/moonlink`, tag `v0.0.1`, `BSL-1.1` + `PG_MOONCAKE LINKING & DISTRIBUTION EXCEPTION`, client crates `MIT`)
+  - `https://github.com/pgsty/pg_mooncake` (`../pg_mooncake`, v0.3.4 baseline `v0.3.4`, `MIT`)
+  - `https://github.com/pgsty/duckdb_mooncake` (`../duckdb_mooncake`, v0.3.4 baseline `v0.0.5`, `MIT`)
+  - `https://github.com/pgsty/moonlink` (`../moonlink`, v0.3.4 baseline `v0.3.0-pgsty.2`, `BSL-1.1` + `PG_MOONCAKE LINKING & DISTRIBUTION EXCEPTION`, client crates `MIT`)
 - **Unified Docs Layout**: All documentation lives directly under `content/docs/` (`intro/`, `getting-started/`, `reference/`, `use-cases/`, `v0.1/`, `about/`) with a single `sidebar_root_for: self` on `content/docs/_index.{md,zh.md}`. Do not split `/docs/` into multiple separate extension sub-roots.
 
 ---

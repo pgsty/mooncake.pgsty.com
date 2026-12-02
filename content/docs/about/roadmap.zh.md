@@ -11,17 +11,16 @@ aliases:
   - /roadmap/
 ---
 
-> [!NOTE]
-> 下方路线图保留了上游 `docs.mooncake.dev/pg/roadmap` 发布的 `pg_mooncake v0.2` 历史设计规划，并补充了当前 `pgsty/pg_mooncake`（`v0.3.0`）分支的长期工程维护重点。
+> 上游部分保留 Mooncake Labs 的 v0.2 设计原文。PGSTY 部分按 `pg_mooncake` v0.3.4 的实际构建组合维护。[发布说明与版本对应表](/zh/release/pg-mooncake-0.3.4/)
 
 ---
 
 ## PGSTY 维护重点（`v0.3.0+`）
 
-[**PGSTY**](https://github.com/pgsty) 维护的 Mooncake 套件（`pg_mooncake v0.3.0`、`duckdb_mooncake v0.0.2`、`moonlink v0.0.1`）专注于生产环境长期可用性、PostgreSQL 大版本覆盖与依赖安全加固：
+`pg_mooncake` v0.3.4 固定 `moonlink` v0.3.0-pgsty.2 和 `duckdb_mooncake` v0.0.5。维护工作覆盖以下路径。
 
-1. **PostgreSQL 14–18 全版本支持**：保持 `pg_mooncake` 与最新 `pgrx`（`0.19.3`）同步，覆盖 Linux（`x86_64` 与 `aarch64`、RHEL/Rocky EL8–EL10、Debian 12/13、Ubuntu 22.04/24.04）上的 PostgreSQL 14、15、16、17 与 18。
-2. **DuckDB `2.0.0` 与 `pg_duckdb 1.2.0` 同步演进**：随着 DuckDB 的 `TableCatalogEntry`、`TableFilterSet` 与 `StorageExtension` C++ 接口演进，持续维护 `pg_mooncake`、`pg_duckdb` 与 `duckdb_mooncake` 之间的 ABI 兼容性。
+1. **PostgreSQL 15–19。** 保持 `pgrx 0.20.0` 下各大版本的构建、CDC 与查询链路可用。
+2. **DuckDB 接口。** 安装和升级要求 `pg_duckdb >= 1.2.1`。参考构建采用 `pg_duckdb 1.2.2` 与 DuckDB `2.0.1`。扫描扩展须与部署所用 DuckDB 版本和平台匹配。
 3. **正确性与快速失败（Fail-Fast）保护**：强制执行 `pg_duckdb` 运行时版本校验、列存表 LSN 一致性快照读取、分区表层级自动设置 `REPLICA IDENTITY FULL`，以及对已弃用辅助函数显式抛出 `0A000` 错误。
 4. **依赖项安全治理**：定期对照 RustSec 漏洞库审计并升级全部三个锁文件（`pg_mooncake`、`moonlink`、`duckdb_mooncake/moonlink_ffi`）中的 Rust 依赖项。
 

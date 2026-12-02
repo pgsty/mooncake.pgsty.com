@@ -4,9 +4,9 @@ Companion documentation and engineering blog for the [**PGSTY**](https://github.
 
 | Project | Version | License | Repository | Local Checkout | Role |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **`pg_mooncake`** | `v0.3.0` | `MIT` | [`pgsty/pg_mooncake`](https://github.com/pgsty/pg_mooncake) | `../pg_mooncake` | PostgreSQL columnstore table extension (`pgrx 0.19.3`, `pg_duckdb 1.2.0`) |
-| **`duckdb_mooncake`** | `v0.0.2` | `MIT` | [`pgsty/duckdb_mooncake`](https://github.com/pgsty/duckdb_mooncake) | `../duckdb_mooncake` | DuckDB `2.0.0` storage extension attaching to Moonlink tables |
-| **`moonlink`** | `v0.0.1` | `BSL-1.1` + Exception (`MIT` client crates) | [`pgsty/moonlink`](https://github.com/pgsty/moonlink) | `../moonlink` | Real-time Iceberg & Parquet buffer engine |
+| **`pg_mooncake`** | `v0.3.4` | `MIT` | [`pgsty/pg_mooncake`](https://github.com/pgsty/pg_mooncake) | `../pg_mooncake` | PostgreSQL columnstore table extension (`pgrx 0.20.0`, `pg_duckdb >= 1.2.1`) |
+| **`duckdb_mooncake`** | `v0.0.5` | `MIT` | [`pgsty/duckdb_mooncake`](https://github.com/pgsty/duckdb_mooncake) | `../duckdb_mooncake` | DuckDB `2.0.1` storage extension attaching to Moonlink tables |
+| **`moonlink`** | `v0.3.0-pgsty.2` | `BSL-1.1` + Exception (`MIT` client crates) | [`pgsty/moonlink`](https://github.com/pgsty/moonlink) | `../moonlink` | Real-time Iceberg & Parquet buffer engine |
 
 ---
 
