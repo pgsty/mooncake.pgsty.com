@@ -439,7 +439,7 @@ params:
   ui:
     compare: true
     preset: paper
-    preset_menu: [paper, slate, ink, terminal]
+    preset_menu: [paper, slate, github, ink, news, terminal]
     shell_types: [docs, blog]
     quick_links: [docs, blog]
     sidebar_icon_policy: all
