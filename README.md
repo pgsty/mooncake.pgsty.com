@@ -12,7 +12,7 @@ Companion documentation and engineering blog for the [**PGSTY**](https://github.
 
 ## Site Architecture
 
-Built with **Hugo Extended `0.168.0`**, **Go `1.27.3`**, and **[`github.com/pgsty/oink v1.5.1`](https://github.com/pgsty/oink)** (`GOWORK=off HUGO_MODULE_WORKSPACE=off`).
+Built with **Hugo Extended `0.168.0`**, **Go `1.27.3`**, and **[`github.com/pgsty/oink v1.9.1`](https://github.com/pgsty/oink)** (`GOWORK=off HUGO_MODULE_WORKSPACE=off`).
 
 Unlike multi-extension portals that split `/docs/` into separate sidebar roots, `mooncake.pgsty.com` presents a single unified documentation tree directly under `content/docs/` (`sidebar_root_for: self` on `content/docs/_index.{md,zh.md}`):
 
@@ -32,8 +32,10 @@ Unlike multi-extension portals that split `/docs/` into separate sidebar roots, 
 ```bash
 make dev            # Serve locally at http://localhost:1313
 make check          # Run go mod verify, hugo build, and check_internal_links.py
-make sync-download  # Refresh content/download.{md,zh.md} from PGEXT metadata
+make sync-download  # Refresh the bilingual download tables from ../pgext.cloud/content/e/
 ```
+
+The sync rewrites `content/download.md` and `content/download.zh.md`. Edit release-specific text in the script's page templates. The matrix and download rows use the versions recorded for each package in the catalog. Set `PGEXT_SITE_DIR` to use another catalog checkout, or pass the page directory to `python3 bin/sync_download.py --pgext-dir <directory>`.
 
 `make check` builds into `/tmp/mooncake-check-public` and verifies `0` missing internal targets and `0` missing HTML fragments.
 

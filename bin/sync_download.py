@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import argparse
+import os
 import re
 from pathlib import Path
 
@@ -29,16 +30,6 @@ def parse_pgext_markdown(path: Path) -> dict[str, str]:
 
     version_match = re.search(r"\|\s*\*\*EXT\*\*\s*\|[^|]+\|\s*`([^`]+)`\s*\|", text)
     version = version_match.group(1) if version_match else ""
-    target_version = RELEASE_VERSIONS.get(path.stem, version)
-    if version and target_version and version != target_version:
-        text = re.sub(
-            rf"{re.escape(version)}-\d+PIGSTY",
-            f"{target_version}-1PIGSTY",
-            text,
-        )
-        text = text.replace(f"PIGSTY {version}", f"PIGSTY {target_version}")
-        text = text.replace(f"`{version}`", f"`{target_version}`")
-        version = target_version
 
     matrix_match = re.search(
         r"(\| \*\*Linux\*\* / \*\*PG\*\* \|.*?\n\{\.matrix(?:\s+[^{}\n]*)?\})",
@@ -89,7 +80,7 @@ def build_en(data: dict[str, dict[str, str]]) -> str:
     return f"""---
 title: Download & Install
 linkTitle: Download
-description: Install pg_mooncake (with bundled moonlink and duckdb_mooncake) and pg_duckdb using the pig package manager, source builds, or native RPM/DEB packages across 16 Linux distributions and PostgreSQL 14–18.
+description: Install pg_mooncake and pg_duckdb and find RPM and DEB packages for your PostgreSQL version and platform.
 weight: 30
 icon: fa-solid fa-download
 type: docs
@@ -99,7 +90,7 @@ page_width: wide
 body_class: td-download-page
 ---
 
-Pre-built native RPM and DEB packages for **`pg_mooncake`** (including the embedded **`moonlink`** ingestion engine and **`duckdb_mooncake`** DuckDB extension) are published across **16 Linux OS / CPU architecture targets** (`el8`, `el9`, `el10`, `d12`, `d13`, `u22`, `u24`, `u26` × `x86_64` / `aarch64`) for **PostgreSQL 14, 15, 16, 17, and 18** (80 binary packages across 5 PostgreSQL major versions).
+The catalog lists `pg_mooncake {mc['version']}` with bundled `moonlink` and `duckdb_mooncake`. Find the published RPM or DEB for your PostgreSQL version and platform in the [download table](#pg_mooncake-packages).
 
 {{{{< cards >}}}}
 {{{{< card title="pg_mooncake" link="#pg_mooncake" icon="fa-solid fa-table-columns" badge="v{RELEASE_VERSIONS['pg_mooncake']}" >}}}}
@@ -224,8 +215,8 @@ docker run --name mooncake-demo \\
 | **Type** | **Name / Pattern** | **Version** | **PostgreSQL** | **Dependencies** | **Repository** | **License / Lang** |
 |:---:|:---|:---:|:---:|:---:|:---:|:---:|
 | {{{{< bg "EXT" "PostgreSQL Extension" "blue" >}}}} | [`pg_mooncake`](/docs/intro/) | `{RELEASE_VERSIONS['pg_mooncake']}` | {{{{< pgver "18,17,16,15,14" "g,g,g,g,g" >}}}} | `pg_duckdb` (`1.2.0`) | [PGEXT #2440](https://pgext.cloud/e/pg_mooncake) | {{{{< bg "MIT" "License: MIT (with BSL-1.1 Exception for Moonlink)" "green" >}}}} |
-| {{{{< bg "RPM" "EL 8 / 9 / 10 RPM Package" "orange" >}}}} | `pg_mooncake_$v` | `{mc['version']}` | {{{{< pgver "18,17,16,15,14" "g,g,g,g,g" >}}}} | `pg_duckdb_$v` | {{{{< bg "PIGSTY" "Pigsty PGSQL YUM Repository" "green" >}}}} | {{{{< bg "Rust" "Implemented in Rust (pgrx 0.19.3) & C++" "orange" >}}}} |
-| {{{{< bg "DEB" "Debian & Ubuntu DEB Package" "purple" >}}}} | `postgresql-$v-pg-mooncake` | `{mc['version']}` | {{{{< pgver "18,17,16,15,14" "g,g,g,g,g" >}}}} | `postgresql-$v-pg-duckdb` | {{{{< bg "PIGSTY" "Pigsty PGSQL APT Repository" "green" >}}}} | {{{{< bg "Rust" "Implemented in Rust (pgrx 0.19.3) & C++" "orange" >}}}} |
+| {{{{< bg "RPM" "EL 8 / 9 / 10 RPM Package" "orange" >}}}} | `pg_mooncake_$v` | [Package versions](#pg_mooncake-packages) | [Matrix](#pg_mooncake-matrix) | `pg_duckdb_$v` | {{{{< bg "PIGSTY" "Pigsty PGSQL YUM Repository" "green" >}}}} | {{{{< bg "Rust" "Implemented in Rust (pgrx 0.19.3) & C++" "orange" >}}}} |
+| {{{{< bg "DEB" "Debian & Ubuntu DEB Package" "purple" >}}}} | `postgresql-$v-pg-mooncake` | [Package versions](#pg_mooncake-packages) | [Matrix](#pg_mooncake-matrix) | `postgresql-$v-pg-duckdb` | {{{{< bg "PIGSTY" "Pigsty PGSQL APT Repository" "green" >}}}} | {{{{< bg "Rust" "Implemented in Rust (pgrx 0.19.3) & C++" "orange" >}}}} |
 {{.packages .wide .expand}}
 
 ### Availability Matrix (`pg_mooncake`) {{#pg_mooncake-matrix}}
@@ -257,7 +248,7 @@ def build_zh(data: dict[str, dict[str, str]]) -> str:
     return f"""---
 title: 下载与安装
 linkTitle: 下载
-description: 使用 pig 包管理器、源码编译或原生 RPM / DEB 软件包，在 16 个 Linux 发行版平台与 PostgreSQL 14–18 上安装 pg_mooncake（内置 moonlink 与 duckdb_mooncake）及 pg_duckdb。
+description: 使用 pig 安装 pg_mooncake 和 pg_duckdb，按 PostgreSQL 版本和平台查找 RPM、DEB 软件包。
 weight: 30
 icon: fa-solid fa-download
 type: docs
@@ -267,7 +258,7 @@ page_width: wide
 body_class: td-download-page
 ---
 
-**`pg_mooncake`**（内嵌 **`moonlink`** 实时摄取引擎与 **`duckdb_mooncake`** DuckDB 扩展）已面向 **16 个 Linux 发行版与 CPU 架构目标**（`el8`、`el9`、`el10`、`d12`、`d13`、`u22`、`u24`、`u26` × `x86_64` / `aarch64`）以及 **PostgreSQL 14、15、16、17、18** 五个大版本构建并发布原生 RPM 与 DEB 软件包（共计 80 个预编译二进制包）。
+目录收录的 `pg_mooncake {mc['version']}` 包含 `moonlink` 和 `duckdb_mooncake`。各 PostgreSQL 版本和平台可用的 RPM 与 DEB 见[下载表](#pg_mooncake-packages)。
 
 {{{{< cards >}}}}
 {{{{< card title="pg_mooncake" link="#pg_mooncake" icon="fa-solid fa-table-columns" badge="v{RELEASE_VERSIONS['pg_mooncake']}" >}}}}
@@ -392,8 +383,8 @@ docker run --name mooncake-demo \\
 | **类型** | **名称 / 命名模式** | **版本** | **PG 版本** | **依赖项** | **软件仓库** | **许可证 / 语言** |
 |:---:|:---|:---:|:---:|:---:|:---:|:---:|
 | {{{{< bg "EXT" "PostgreSQL 扩展" "blue" >}}}} | [`pg_mooncake`](/zh/docs/intro/) | `{RELEASE_VERSIONS['pg_mooncake']}` | {{{{< pgver "18,17,16,15,14" "g,g,g,g,g" >}}}} | `pg_duckdb` (`1.2.0`) | [PGEXT #2440](https://pgext.cloud/e/pg_mooncake) | {{{{< bg "MIT" "许可证: MIT (Moonlink 含 BSL-1.1 链接豁免)" "green" >}}}} |
-| {{{{< bg "RPM" "EL 8 / 9 / 10 RPM 软件包" "orange" >}}}} | `pg_mooncake_$v` | `{mc['version']}` | {{{{< pgver "18,17,16,15,14" "g,g,g,g,g" >}}}} | `pg_duckdb_$v` | {{{{< bg "PIGSTY" "Pigsty PGSQL YUM 软件源" "green" >}}}} | {{{{< bg "Rust" "使用 Rust (pgrx 0.19.3) 与 C++ 编写" "orange" >}}}} |
-| {{{{< bg "DEB" "Debian & Ubuntu DEB 软件包" "purple" >}}}} | `postgresql-$v-pg-mooncake` | `{mc['version']}` | {{{{< pgver "18,17,16,15,14" "g,g,g,g,g" >}}}} | `postgresql-$v-pg-duckdb` | {{{{< bg "PIGSTY" "Pigsty PGSQL APT 软件源" "green" >}}}} | {{{{< bg "Rust" "使用 Rust (pgrx 0.19.3) 与 C++ 编写" "orange" >}}}} |
+| {{{{< bg "RPM" "EL 8 / 9 / 10 RPM 软件包" "orange" >}}}} | `pg_mooncake_$v` | [各平台版本](#pg_mooncake-packages) | [兼容矩阵](#pg_mooncake-matrix) | `pg_duckdb_$v` | {{{{< bg "PIGSTY" "Pigsty PGSQL YUM 软件源" "green" >}}}} | {{{{< bg "Rust" "使用 Rust (pgrx 0.19.3) 与 C++ 编写" "orange" >}}}} |
+| {{{{< bg "DEB" "Debian & Ubuntu DEB 软件包" "purple" >}}}} | `postgresql-$v-pg-mooncake` | [各平台版本](#pg_mooncake-packages) | [兼容矩阵](#pg_mooncake-matrix) | `postgresql-$v-pg-duckdb` | {{{{< bg "PIGSTY" "Pigsty PGSQL APT 软件源" "green" >}}}} | {{{{< bg "Rust" "使用 Rust (pgrx 0.19.3) 与 C++ 编写" "orange" >}}}} |
 {{.packages .wide .expand}}
 
 ### 可用性矩阵 (`pg_mooncake`) {{#pg_mooncake-matrix}}
@@ -422,12 +413,13 @@ Pigsty PGSQL 软件仓库中的所有 RPM 与 DEB 软件包均使用 GPG 密钥�
 
 def main() -> None:
     root = Path(__file__).resolve().parent.parent
+    site = Path(os.environ.get("PGEXT_SITE_DIR") or root.parent / "pgext.cloud").expanduser()
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
         "--pgext-dir",
         type=Path,
-        default=root.parent / "pgext" / "content" / "e",
-        help="Path to pgext/content/e directory",
+        default=site / "content" / "e",
+        help="Extension page directory (default: content/e under PGEXT_SITE_DIR or the sibling pgext.cloud checkout)",
     )
     args = parser.parse_args()
 

@@ -4,7 +4,7 @@
 
 This repository maintains the Mooncake companion site for `pg_mooncake`, `duckdb_mooncake` and `moonlink`. Use the tagged `pg_mooncake` submodule revisions and the matching note under `content/release/` to identify the supported combination.
 
-- **Framework**: Hugo Extended `0.168.0` + Go `1.27.3` + `github.com/pgsty/oink v1.5.1`
+- **Framework**: Hugo Extended `0.168.0` + Go `1.27.3` + `github.com/pgsty/oink v1.9.1`
 - **Upstream Docs Source**: Historical `https://docs.mooncake.dev/` snapshot (`https://web.archive.org/web/20251207085834/https://docs.mooncake.dev/pg/intro/`)
 - **Code Repositories**:
   - `https://github.com/pgsty/pg_mooncake` (`../pg_mooncake`, v0.3.4 baseline `v0.3.4`, `MIT`)
@@ -16,8 +16,8 @@ This repository maintains the Mooncake companion site for `pg_mooncake`, `duckdb
 
 ## 2. Hard Rules
 
-1. **Pure OINK 1.5.1**:
-   - Rely on `github.com/pgsty/oink v1.5.1` layouts, shortcodes, and `data/home/en.yaml` sections. Do not copy or fork OINK templates into `layouts/` unless strictly necessary.
+1. **Pure OINK 1.9.1**:
+   - Rely on `github.com/pgsty/oink v1.9.1` layouts, shortcodes, and `data/home/en.yaml` sections. Do not copy or fork OINK templates into `layouts/` unless strictly necessary.
    - Always run Hugo with `GOWORK=off HUGO_MODULE_WORKSPACE=off`.
    - Never enable `--panicOnWarning` or `HUGO_PANICONWARNING`.
 
